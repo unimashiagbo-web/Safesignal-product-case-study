@@ -83,3 +83,9 @@ My Role – Product Manager
  Conclusion
 
 SafeSignal is more than a safety app — it is a community-driven response system designed to make safety faster, smarter, and more accessible.
+
+PRD https://docs.google.com/document/d/1-j42Cq9p_gn1PJqH0hh2GpjuYCfgUhPN1l3rrZ9kALk/edit?usp=drivesdk
+
+PROTOTYPE https://signal-shield-style.lovable.app/
+
+
